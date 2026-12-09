@@ -1,5 +1,5 @@
-# Full Stack Developer Capstone Project
+# fullstack_developer_capstone
 
 Repository Name: xrwvm-fullstack_developer_capstone
 
-Project Name: Best Cars Dealership Review Application
+Project Name: fullstack_developer_capstone
